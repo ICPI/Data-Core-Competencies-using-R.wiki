@@ -8,3 +8,6 @@ Useful material in no particular order
 - [Writing Readable Code with Pipes](https://www.rstudio.com/resources/videos/writing-readable-code-with-pipes/) from RStudio::conf
 - Garolemund's [Master the Tidyverse Class Materials](https://github.com/rstudio/master-the-tidyverse)
 - Try to incorporate aspects [running a course with GitHub](http://happygitwithr.com/classroom-overview.html)
+- Prime hints for running a data project in [R](https://kkulma.github.io/2018-03-18-Prime-Hints-for-Running-a-data-project-in-R/)
+- Multipart series on R workflow best [practices](https://etherpad.opennews.org/p/rworkflow)
+- [What Every Early Career Researcher Should Know about Research Data Management](https://www.icsu-wds.org/news/blog/what-every-ecr-should-know-about-rdm)
