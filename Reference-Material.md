@@ -1,4 +1,5 @@
 Useful material in no particular order
+- Moving from Excel to R - [Where do things live in R? R for Excel Users?](http://rex-analytics.com/things-live-r-r-excel-users/)
 - David Robinson from the RStudio::conf on [tips for teaching beginners the tidyverse](https://www.rstudio.com/resources/videos/teach-the-tidyverse-to-beginners/)
 - Wickham & Grolemund's [R for Data Science](http://r4ds.had.co.nz/)
 - David Robinson on [teaching the tidyverse to beginners](http://varianceexplained.org/r/teach-tidyverse/)
