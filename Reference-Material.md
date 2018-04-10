@@ -11,3 +11,4 @@ Useful material in no particular order
 - Prime hints for running a data project in [R](https://kkulma.github.io/2018-03-18-Prime-Hints-for-Running-a-data-project-in-R/)
 - Multipart series on R workflow best [practices](https://etherpad.opennews.org/p/rworkflow)
 - [What Every Early Career Researcher Should Know about Research Data Management](https://www.icsu-wds.org/news/blog/what-every-ecr-should-know-about-rdm)
+- Project oriented [workflow](https://www.tidyverse.org/articles/2017/12/workflow-vs-script/)
