@@ -1,4 +1,20 @@
-1. **principles of [tidy data](https://vita.had.co.nz/papers/tidy-data.pdf)**
+## Core Competencies
+  - principles of tidy data
+  - reproducibility/transparency
+  - workflow basics
+  - data visualizing (basics)
+  - data transformation*
+  - conditions - if/ifelse statements
+  - summarizing data
+  - reshaping data
+  - merging datasets
+  - iterating
+  - working with string data
+  - importing/exporting/data formats
+
+---
+
+### principles of [tidy data](https://vita.had.co.nz/papers/tidy-data.pdf)
    - standard/consistent way to organize data in datasets
    - facilitate data exploration
    - principles
@@ -6,7 +22,7 @@
      2. Each observation must have its own row.
      3. Each value must have its own cell.
    - what are mess datasets?
-2. **reproducibility/transparency**
+### reproducibility/transparency
    - why do we write code?
    - code should be "self evident" but you should comment on "the why" and to break into smaller units/chunks of code
    - reproducibility: why?
@@ -17,7 +33,7 @@
      - Was it done efficiently?
     - Add README.md file
     - Share code/results in dynamic web-based documents, eg Github
-3. **workflow basics**
+### workflow basics
    - Use of R projects in R studio
    - Use of `here`
    - Human readable file structure
@@ -29,31 +45,58 @@
    - break out long code into multiple scripts
    - separate out code, data, and other documents
    - Add README.md documents to explain purpose/work/context/nuances/other info AND keep it up to date!
-4. **data visualizing (basics)**
+### data visualizing (basics)
    - benefits of visualizing (e.g. Anscombe's quartet)
    - value of seeing data while working with it, understand distributions and outliers
    - `ggplot()` syntax/template
    - different types of plots
    - aesthetics
    - faceting/small multiples
-5. **data transformation** 
+### data transformation
    - working with "verbs"
+   - pseudo coding exercise
    - from R4DS:
      - Pick observations by their values (`filter()`).
      - Reorder the rows (`arrange()`).
      - Pick variables by their names (`select()`).
      - Create new variables with functions of existing variables (`mutate()`).
      - Collapse many values down to a single summary (`summarise()`).
-6. **conditions - if/ifelse statements**
+### conditions - if/ifelse statements
    - logical operators
    - using `ifelse()` vs `case_when()`
    - `if` statements (where condition y is met do x)
-7. **summarizing data**
-    - melt v cast
-    - `group()`
+### summarizing data
+    - `group_by()`
     - `summarise()` & `summarise_at()`
-8. **reshaping data**
-9. **merging datasets**
-10. **iterating**
-11. **working with string data**
-12. **importing/exporting/data formats**
+    - working with NAs
+### reshaping data
+    - melt v cast
+    - visualizing the changes being made
+    - id, value
+### merging datasets
+    - relational data
+    - keys
+    - join types
+    - benefits of `anti_join()`
+    - join problems
+### iterating
+    - automate the boring stuff
+    - within console, ALT+SHIFT
+    - loops
+    - functions
+    - taking your loops to the next level with `purrr`
+### working with string data
+    - `stringr` package
+    - `paste()` & `str_c()`
+    - basics of regex [regular expressions] and matching patterns
+    - `to_lower()`
+    - `str_replace()`
+    - `select()` opitons of `starts_with()`, `ends_with()`, `contains()`
+### importing/exporting/data formats
+    - `readr` and `readxl` packages
+    - `Sys.glob()`
+    - column types
+    - skip
+    - reading from GitHub
+    - exporting NAs
+    - reminder to never touch raw data
