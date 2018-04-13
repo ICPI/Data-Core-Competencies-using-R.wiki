@@ -1,23 +1,23 @@
 ## Core Competencies
-  - principles of tidy data
-  - reproducibility/transparency
-  - workflow basics
-  - data visualizing (basics)
-  - data transformation*
-  - conditions - if/ifelse statements
-  - summarizing data
-  - reshaping data
-  - merging datasets
-  - iterating
-  - working with string data
-  - importing/exporting/data formats
+- [principles of tidy data](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#principles-of-tidy-data)
+- [reproducibility/transparency](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#reproducibilitytransparency)
+- [workflow basics](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#workflow-basics)
+- [data visualizing (basics)](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#data-visualizing-basics)
+- [data transformation](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#data-transformation)
+- [conditions - if/ifelse statements](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#conditions---ififelse-statements)
+- [summarizing data](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#summarizing-data)
+- [reshaping data](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#reshaping-data)
+- [merging datasets](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#merging-datasets)
+- [iterating](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#iterating)
+- [working with string data](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#working-with-string-data)
+- [importing/exporting/data formats](https://github.com/ICPI/Data-Core-Competencies-using-R/wiki/Core-Competencies#importingexportingdata-formats)
 
 ---
 
-### principles of [tidy data](https://vita.had.co.nz/papers/tidy-data.pdf)
+### principles of tidy data
    - standard/consistent way to organize data in datasets
    - facilitate data exploration
-   - principles
+   - principles ([Wickham](https://vita.had.co.nz/papers/tidy-data.pdf))
      1. Each variable must have its own column. 
      2. Each observation must have its own row.
      3. Each value must have its own cell.
