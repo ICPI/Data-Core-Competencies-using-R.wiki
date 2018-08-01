@@ -1,4 +1,11 @@
 Useful material in no particular order
+
+- Download R - [download](https://cran.cnr.berkeley.edu/)
+- Download RStudio - [download](https://www.rstudio.com/products/rstudio/download/)
+- Intro video on [Using RStudio](https://www.youtube.com/watch?v=riONFzJdXcs) 
+- How to download [R & RStudio](https://www.youtube.com/watch?v=5ZbjUEg4a1g)
+- [Coding Basics](https://www.youtube.com/watch?v=UYclmg1_KLk&t=0s&list=PLqzoL9-eJTNBDdKgJgJzaQcY6OXmsXAHU&index=4)
+
 - Moving from Excel to R - [Where do things live in R? R for Excel Users?](http://rex-analytics.com/things-live-r-r-excel-users/)
 - David Robinson from the RStudio::conf on [tips for teaching beginners the tidyverse](https://www.rstudio.com/resources/videos/teach-the-tidyverse-to-beginners/)
 - Wickham & Grolemund's [R for Data Science](http://r4ds.had.co.nz/)
