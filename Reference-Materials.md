@@ -20,3 +20,4 @@ Useful material in no particular order
 - [What Every Early Career Researcher Should Know about Research Data Management](https://www.icsu-wds.org/news/blog/what-every-ecr-should-know-about-rdm)
 - Project oriented [workflow](https://www.tidyverse.org/articles/2017/12/workflow-vs-script/)
 - [Base R Cheat Sheet](https://www.povertyactionlab.org/sites/default/files/r-cheat-sheet.pdf)
+- DJ Navarro's [Tidyverse for Beginners](https://slides.com/djnavarro/tidyverse-for-beginners#/)
