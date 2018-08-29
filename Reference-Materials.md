@@ -14,7 +14,7 @@ Useful material in no particular order
 - Wickham's [R style guide](http://adv-r.had.co.nz/Style.html)
 - [Writing Readable Code with Pipes](https://www.rstudio.com/resources/videos/writing-readable-code-with-pipes/) from RStudio::conf
 - Garolemund's [Master the Tidyverse Class Materials](https://github.com/rstudio/master-the-tidyverse)
-- Navarro's workshop on [Tidyverse for beginners](https://slides.com/djnavarro/tidyverse-for-beginners#/)
+- Danielle Navarro's workshop on [Tidyverse for beginners](https://slides.com/djnavarro/tidyverse-for-beginners#/)
 - Try to incorporate aspects [running a course with GitHub](http://happygitwithr.com/classroom-overview.html)
 - Prime hints for running a data project in [R](https://kkulma.github.io/2018-03-18-Prime-Hints-for-Running-a-data-project-in-R/)
 - Multipart series on R workflow best [practices](https://etherpad.opennews.org/p/rworkflow)
